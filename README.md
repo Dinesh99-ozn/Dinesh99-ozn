@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Dinesh%20Prasad%20Bhattarai&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=HR%20and%20Payroll%20Administrator%20%7C%20People%20Analytics%20%2F%20HRIS%20(in%20training)&descAlignY=60&descSize=16" alt="Dinesh Prasad Bhattarai banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F3A5F&height=230&section=header&text=Dinesh%20Prasad%20Bhattarai&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=HR%20and%20Payroll%20Administrator%20%7C%20People%20Analytics%20%2F%20HRIS%20(in%20training)&descAlignY=60&descSize=16" alt="Dinesh Prasad Bhattarai banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=2C9CF0&center=true&vCenter=true&width=760&lines=HR+and+Payroll+Administration+%E2%80%94+London%2C+United+Kingdom;People+Analytics+%2F+HRIS+%E2%80%94+currently+in+training;Excel%2C+SQL+and+Power+BI+%E2%80%94+learning%2C+not+yet+proficient;MSc+Software+Engineering+%7C+BSc+Computer+Science" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=2C9CF0&center=true&vCenter=true&width=680&lines=HR+%26+Payroll+Administrator+%E2%80%94+London;People+Analytics+%2F+HRIS+%E2%80%94+in+training;Excel%2C+SQL+%26+Power+BI+%E2%80%94+learning;MSc+Software+Engineering+%7C+BSc+Computer+Science" alt="Typing introduction" />
 
 [![Open to Work](https://img.shields.io/badge/Open%20to%20Work-HR%20%7C%20Payroll%20%7C%20People%20Analytics-2ea44f?style=for-the-badge&logo=briefcase&logoColor=white)](#connect)
 [![London](https://img.shields.io/badge/London-United%20Kingdom-0F2027?style=for-the-badge&logo=googlemaps&logoColor=white)](#connect)
@@ -69,9 +69,11 @@ I am an **HR and payroll administration professional** based in **London**, with
 
 | Project | What it shows |
 |---|---|
-| 🎓 [Student-management-system](https://github.com/Dinesh99-ozn/Student-management-system) | Student management application built as a software project |
-| ⚙️ [student-management-DevOps](https://github.com/Dinesh99-ozn/student-management-DevOps) | Student management system with a DevOps focus |
-| 🏦 [simple-banking-app](https://github.com/Dinesh99-ozn/simple-banking-app) | Simple banking application project |
+| 🧑‍💼 [hr-api-project](https://github.com/Dinesh99-ozn/hr-api-project) | HR background-check system (FastAPI) — candidate checks, documents, reporting and analytics |
+| 🎓 [Student-Management-System-dnsh104](https://github.com/Dinesh99-ozn/Student-Management-System-dnsh104) | Microservices student management system — React, Node/Express, PostgreSQL, Docker, Jenkins and AWS |
+| 📝 [student-feedback-system](https://github.com/Dinesh99-ozn/student-feedback-system) | Student feedback UI prototype — React, TypeScript and Vite |
+| 🏦 [simple-banking-app](https://github.com/Dinesh99-ozn/simple-banking-app) | Console Java banking app demonstrating OOP |
+| 🐍 [Student-management-system](https://github.com/Dinesh99-ozn/Student-management-system) | Console Python student records manager (CRUD) |
 
 ---
 
@@ -114,6 +116,6 @@ I am an **HR and payroll administration professional** based in **London**, with
 
 📍 London, United Kingdom
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=110&section=footer" alt="Footer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F3A5F&height=110&section=footer" alt="Footer banner" />
 
 </div>
