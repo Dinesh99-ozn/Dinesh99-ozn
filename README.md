@@ -6,7 +6,7 @@
 
 [![Open to Work](https://img.shields.io/badge/Open%20to%20Work-HR%20%7C%20Payroll%20%7C%20People%20Analytics-2ea44f?style=for-the-badge&logo=briefcase&logoColor=white)](#connect)
 [![London](https://img.shields.io/badge/London-United%20Kingdom-0F2027?style=for-the-badge&logo=googlemaps&logoColor=white)](#connect)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinesh-prasad-bhattarai-68ab1b203/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinesh-prasad-bhattarai/)
 [![Email](https://img.shields.io/badge/Email-dnsh105%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dnsh105@gmail.com)
 ![Profile views](https://komarev.com/ghpvc/?username=Dinesh99-ozn&label=Profile%20views&color=2C9CF0&style=for-the-badge)
 
@@ -119,7 +119,7 @@ I am an **HR and payroll administration professional** based in **London**, with
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dinesh--prasad--bhattarai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinesh-prasad-bhattarai-68ab1b203/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dinesh--prasad--bhattarai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinesh-prasad-bhattarai/)
 [![Email](https://img.shields.io/badge/Gmail-dnsh105%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dnsh105@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Dinesh99--ozn-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dinesh99-ozn)
 
