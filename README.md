@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1F3A5F&height=230&section=header&text=Dinesh%20Prasad%20Bhattarai&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=HR%20and%20Payroll%20Administrator%20%7C%20People%20Analytics%20%2F%20HRIS%20(in%20training)&descAlignY=60&descSize=16" alt="Dinesh Prasad Bhattarai banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F3A5F&height=230&section=header&text=Dinesh%20Prasad%20Bhattarai&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=HR%20and%20Payroll%20Administrator%20%7C%20People%20Analytics%20%2F%20HRIS%20(in%20training)&descAlignY=60&descSize=16" alt="Dinesh Prasad Bhattarai banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=2C9CF0&center=true&vCenter=true&width=680&lines=HR+%26+Payroll+Administrator+%E2%80%94+London;People+Analytics+%2F+HRIS+%E2%80%94+in+training;Excel%2C+SQL+%26+Power+BI+%E2%80%94+learning;MSc+Software+Engineering+%7C+BSc+Computer+Science" alt="Typing introduction" />
 
