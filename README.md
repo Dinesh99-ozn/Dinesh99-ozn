@@ -97,6 +97,15 @@ I am an **HR and payroll administration professional** based in **London**, with
 
 ---
 
+## 🏅 Certifications
+
+- **Google Agents Intensive Capstone** — Google, 2025
+- **Associate Cloud Engineer** — Google Cloud, 2022 *(expired; shown for history)*
+- **OCI Foundations Associate** — Oracle, 2022 *(expired; shown for history)*
+- **Cisco CCNA course modules: ITN, SWRE & ENSA** — Cisco, 2021 *(course completion; not a current CCNA certification)*
+
+---
+
 ## 🌍 Languages
 
 ![English](https://img.shields.io/badge/English-0F2027?style=flat-square)
