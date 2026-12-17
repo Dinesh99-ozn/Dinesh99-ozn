@@ -1,53 +1,119 @@
-# Dinesh Prasad Bhattarai
+<div align="center">
 
-**HR & Payroll Administrator | People Analytics / HRIS (in training) | London, United Kingdom**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Dinesh%20Prasad%20Bhattarai&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=HR%20and%20Payroll%20Administrator%20%7C%20People%20Analytics%20%2F%20HRIS%20(in%20training)&descAlignY=60&descSize=16" alt="Dinesh Prasad Bhattarai banner" />
 
-## About
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=2C9CF0&center=true&vCenter=true&width=760&lines=HR+and+Payroll+Administration+%E2%80%94+London%2C+United+Kingdom;People+Analytics+%2F+HRIS+%E2%80%94+currently+in+training;Excel%2C+SQL+and+Power+BI+%E2%80%94+learning%2C+not+yet+proficient;MSc+Software+Engineering+%7C+BSc+Computer+Science" alt="Typing introduction" />
 
-I am an HR and payroll administration professional based in London, with a background in computer science and software engineering. I bring together hands-on experience in employee records, payroll support and onboarding with a growing focus on people analytics and HR systems (HRIS) — using data to support accurate, well-organised people operations.
+[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-HR%20%7C%20Payroll%20%7C%20People%20Analytics-2ea44f?style=for-the-badge&logo=briefcase&logoColor=white)](#connect)
+[![London](https://img.shields.io/badge/London-United%20Kingdom-0F2027?style=for-the-badge&logo=googlemaps&logoColor=white)](#connect)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinesh-prasad-bhattarai-7b1a5a1b8/)
+[![Email](https://img.shields.io/badge/Email-dnsh105%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dnsh105@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=Dinesh99-ozn&label=Profile%20views&color=2C9CF0&style=for-the-badge)
 
-## Experience
+</div>
 
-- **HR & Payroll Administration — Boom Construction, Doha (2018–2023)**
-  Five years supporting HR and payroll administration, including employee records, onboarding documentation and payroll-related processes.
-- **Administration & Data Support — BlueFox (2025)**
-  Administrative and data support work, maintaining accurate records and supporting day-to-day operations.
+---
 
-## Education
+## 👋 About Me
 
-- **MSc Software Engineering**
-- **BSc Computer Science**
+I am an **HR and payroll administration professional** based in **London**, with a background in computer science and software engineering. I am now training toward **People Analytics and HRIS** work — bringing together hands-on HR/payroll operations experience with growing data skills.
 
-## Skills
+- 🏢 **Experience:** HR & payroll administration, employee records, onboarding documentation, and data support
+- 🎓 **Education:** MSc Software Engineering · BSc Computer Science
+- 📊 **Currently in training:** Microsoft Excel, SQL, and Power BI for people analytics *(in training — not yet proficient)*
+- 🌱 **Also learning:** Python basics and practical software projects on GitHub
+- 🌍 **Languages:** English · Nepali · Hindi · Arabic
+- 💼 **Open to:** HR / Payroll Administrator and People Analytics / HRIS trainee opportunities in London
 
-**HR & Administration**
-- HR administration
-- Payroll administration support
-- Employee records management
-- Onboarding support
-- Confidential data handling and record accuracy
+---
 
-**Data & Technology**
-- Microsoft Excel — currently in training / developing skills for people analytics
-- SQL — currently in training (not yet proficient)
-- Power BI — currently in training (not yet proficient)
-- Python basics, from my computer science degree
+## 💼 Experience
 
-## Current Focus
+| Role | Organisation | Period | Highlights |
+|---|---|---|---|
+| 🧑‍💼 HR & Payroll Administration | **Boom Construction, Doha** | 2018–2023 | Five years supporting HR and payroll administration, including employee records and onboarding documentation |
+| 🗂️ Administration & Data Support | **BlueFox** | 2025 | Administration and data support |
 
-Developing skills in **People Analytics and HRIS**, including training in Excel, SQL and Power BI, to combine my HR/payroll experience and computing background in data-informed HR roles.
+---
 
-## Languages
+## 🛠️ Skills
 
-- English
-- Nepali
-- Hindi
-- Arabic
+### ✅ Professional experience
 
-## Contact
+![HR Administration](https://img.shields.io/badge/HR%20Administration-203A43?style=for-the-badge)
+![Payroll Administration](https://img.shields.io/badge/Payroll%20Administration-2C5364?style=for-the-badge)
+![Employee Records](https://img.shields.io/badge/Employee%20Records-0F766E?style=for-the-badge)
+![Onboarding Documentation](https://img.shields.io/badge/Onboarding%20Documentation-7C3AED?style=for-the-badge)
+![Data Support](https://img.shields.io/badge/Data%20Support-B45309?style=for-the-badge)
 
-- **Email:** dnsh105@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/dinesh-prasad-bhattarai-68ab1b203
-- **Location:** London, United Kingdom
+### 📚 In training — honest labels
 
-*Open to opportunities in HR administration, payroll administration, HRIS and people analytics support roles.*
+> ⚠️ The tools below are **currently in training**. I am learning them for People Analytics / HRIS work and do **not** yet claim professional proficiency.
+
+![Excel - in training](https://img.shields.io/badge/Microsoft%20Excel-IN%20TRAINING-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SQL - in training](https://img.shields.io/badge/SQL-IN%20TRAINING-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI - in training](https://img.shields.io/badge/Power%20BI-IN%20TRAINING-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python basics](https://img.shields.io/badge/Python-BASICS-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### 💻 Tools & technologies I use in projects
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,git,github,vscode&perline=8" alt="Python, JavaScript, TypeScript, HTML, CSS, Git, GitHub and VS Code icons" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it shows |
+|---|---|
+| 🎓 [Student-management-system](https://github.com/Dinesh99-ozn/Student-management-system) | Student management application built as a software project |
+| ⚙️ [student-management-DevOps](https://github.com/Dinesh99-ozn/student-management-DevOps) | Student management system with a DevOps focus |
+| 🏦 [simple-banking-app](https://github.com/Dinesh99-ozn/simple-banking-app) | Simple banking application project |
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dinesh99-ozn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Dinesh99-ozn GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dinesh99-ozn&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=Dinesh99-ozn&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
+
+</div>
+
+---
+
+## 🎓 Education
+
+- 🎓 **MSc Software Engineering**
+- 🎓 **BSc Computer Science**
+
+---
+
+## 🌍 Languages
+
+![English](https://img.shields.io/badge/English-0F2027?style=flat-square)
+![Nepali](https://img.shields.io/badge/Nepali-DC143C?style=flat-square)
+![Hindi](https://img.shields.io/badge/Hindi-F59E0B?style=flat-square)
+![Arabic](https://img.shields.io/badge/Arabic-0F766E?style=flat-square)
+
+---
+
+## 🤝 Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dinesh--prasad--bhattarai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinesh-prasad-bhattarai-7b1a5a1b8/)
+[![Email](https://img.shields.io/badge/Gmail-dnsh105%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dnsh105@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Dinesh99--ozn-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dinesh99-ozn)
+
+📍 London, United Kingdom
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=110&section=footer" alt="Footer banner" />
+
+</div>
